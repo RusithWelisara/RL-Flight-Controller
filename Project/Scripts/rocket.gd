@@ -1,16 +1,20 @@
 extends RigidBody3D
 
 @export var landing_pad: Node3D
-@export var max_main_thrust: float = 2800.0 # ~2.8x gravity weight (100kg * 9.8 = 980N)
-@export var max_gimbal_angle: float = deg_to_rad(15.0)
-@export var gimbal_speed: float = 10.0
-@export var rcs_thrust: float = 120.0
+#@export var max_main_thrust: float = 2800.0 # ~2.8x gravity weight (100kg * 9.8 = 980N)
+@export var rocket_mass: float = 25000.0
+@export var max_main_thrust: float = 900000.0
+@export var max_gimbal_angle: float = deg_to_rad(8.0)
+@export var gimbal_speed: float = deg_to_rad(15.0)
+@export var rcs_thrust: float = 2000.0
 
 @onready var gimbal_pivot: Node3D = $GimbalPivot
 @onready var main_nozzle: Marker3D = $GimbalPivot/MainNozzle
 @onready var ai_controller: AIController3D = $AIController3D
 
 var prev_distance: float = 0.0
+
+var success_count: int = 0
 
 func _ready() -> void:
 	body_entered.connect(_on_body_entered)
@@ -90,6 +94,8 @@ func _on_body_entered(body: Node) -> void:
 	# Successful landing criteria: hit the pad, slow speed (< 3.5 m/s), upright
 	if body.is_in_group("landing_pad") and speed < 3.5 and up_alignment > 0.92:
 		ai_controller.reward += 100.0
+		success_count += 1
+		print("Succesful Landings: " , success_count)
 	else:
 		# Crashed on ground, hit pad too fast, or tipped over
 		ai_controller.reward -= 50.0

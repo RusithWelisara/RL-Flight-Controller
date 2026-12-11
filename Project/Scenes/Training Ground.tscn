@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://c7feleb4kvm4b"]
+
+[ext_resource type="PackedScene" uid="uid://b418hjb7q43l5" path="res://Scenes/main.tscn" id="1_sgjrk"]
+[ext_resource type="Script" uid="uid://cak4x6yowfife" path="res://addons/godot_rl_agents/sync.gd" id="2_7jw6m"]
+
+[node name="TrainingGround" type="Node3D" unique_id=783190168]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1346636658]
+transform = Transform3D(1, 0, 0, 0, 0.57892543, 0.81538045, 0, -0.81538045, 0.57892543, 0, 167.51402, 222.0409)
+
+[node name="Main" parent="." unique_id=620813253 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159.38324, 0, -168.79994)
+
+[node name="Main2" parent="." unique_id=1051003728 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.43592, 0, -168.79994)
+
+[node name="Main3" parent="." unique_id=1088653605 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.916718, 0, -168.79994)
+
+[node name="Main4" parent="." unique_id=465387554 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 158.86403, 0, -168.79994)
+
+[node name="Main5" parent="." unique_id=1183250407 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159.38324, 0, -57.190735)
+
+[node name="Main6" parent="." unique_id=2049182376 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.43592, 0, -57.190735)
+
+[node name="Main7" parent="." unique_id=1235969338 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.916718, 0, -57.190735)
+
+[node name="Main8" parent="." unique_id=1370137573 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 158.86403, 0, -57.190735)
+
+[node name="Main9" parent="." unique_id=1378605484 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159.38324, 0, 54.165756)
+
+[node name="Main10" parent="." unique_id=840727992 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.43592, 0, 54.165756)
+
+[node name="Main11" parent="." unique_id=883323712 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.916718, 0, 54.165756)
+
+[node name="Main12" parent="." unique_id=177034068 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 158.86403, 0, 54.165756)
+
+[node name="Main13" parent="." unique_id=167825267 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -159.38324, 0, 165.77496)
+
+[node name="Main14" parent="." unique_id=1179445952 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.43592, 0, 165.77496)
+
+[node name="Main15" parent="." unique_id=1415550652 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.916718, 0, 165.77496)
+
+[node name="Main16" parent="." unique_id=1713126062 instance=ExtResource("1_sgjrk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 158.86403, 0, 165.77496)
+
+[node name="Sync" type="Node" parent="." unique_id=352265142]
+script = ExtResource("2_7jw6m")
+metadata/_custom_type_script = "uid://cak4x6yowfife"
