@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b418hjb7q43l5"]
 
-[ext_resource type="PackedScene" uid="uid://qiroc3fd8vg1" path="res://rocket.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://qiroc3fd8vg1" path="res://Scenes/rocket.tscn" id="1_bo1nx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_y0hho"]
 
@@ -50,6 +50,7 @@ radius = 4.0
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1226327288]
 transform = Transform3D(0.9892725, 0, 0.14608304, 0, 1, 0, -0.14608304, 0, 0.9892725, 0, 15, 25)
+visible = false
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=699809899]
 transform = Transform3D(0.8977454, -0.29715934, -0.32519156, 0.4405148, 0.6055949, 0.662723, 0, -0.7382082, 0.67457306, 0, 3.8309228, 5.0618715)
@@ -57,7 +58,7 @@ transform = Transform3D(0.8977454, -0.29715934, -0.32519156, 0.4405148, 0.605594
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1251512657]
 environment = SubResource("Environment_vctu6")
 
-[node name="Rocket" parent="." unique_id=1300011474 node_paths=PackedStringArray("landing_pad") instance=ExtResource("1_ig7tw")]
+[node name="Rocket" parent="." unique_id=1300011474 node_paths=PackedStringArray("landing_pad") instance=ExtResource("1_bo1nx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.857107, 0)
 landing_pad = NodePath("../Ground/LandingPad")
 

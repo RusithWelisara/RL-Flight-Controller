@@ -11,8 +11,8 @@ config_version=5
 [application]
 
 config/name="Rocket Landing"
-run/main_scene="res://main.tscn"
-config/features=PackedStringArray("4.6", "C#", "GL Compatibility")
+run/main_scene="uid://c7feleb4kvm4b"
+config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [dotnet]
